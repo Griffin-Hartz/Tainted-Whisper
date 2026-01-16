@@ -1,0 +1,634 @@
+fileFormatVersion: 2
+guid: 79208bd5d1341364b80b6579be249b2a
+ModelImporter:
+  serializedVersion: 20200
+  internalIDToNameTable:
+  - first:
+      74: 1827226128182048838
+    second: Run
+  externalObjects: {}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Run
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 35
+      lastFrame: 61
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 35
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: Troll@Run(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Character_group
+      parentName: Troll@Run(Clone)
+      position: {x: -0, y: 1.1018391, z: 0.0076338607}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 2.54, y: 2.54, z: 2.54}
+    - name: Body_Mesh
+      parentName: Character_group
+      position: {x: -0.0000000022144309, y: 0.0030054569, z: -0.4337949}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1.1161, y: 1.1161, z: 1.1161}
+    - name: Belts_body_mesh
+      parentName: Character_group
+      position: {x: 0.0000000137515075, y: 0.0050756834, z: 0.19686782}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1.1161, y: 1.1161, z: 1.1161}
+    - name: Cloth_mesh
+      parentName: Character_group
+      position: {x: 0.000000077615255, y: -0.025191907, z: -0.08473037}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1.1161, y: 1.1161, z: 1.1161}
+    - name: Belts_belt_mesh
+      parentName: Character_group
+      position: {x: 0.00000010422515, y: -0.15271065, z: -0.12646392}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1.1161, y: 1.1161, z: 1.1161}
+    - name: Belts_hands_feet_Mesh
+      parentName: Character_group
+      position: {x: 0.0000000403614, y: 0.02717105, z: -0.11198654}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1.1161, y: 1.1161, z: 1.1161}
+    - name: Armors_Feet_mesh
+      parentName: Character_group
+      position: {x: -0.0000000022144309, y: -0.058760233, z: -0.37539583}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1.1161, y: 1.1161, z: 1.1161}
+    - name: Character001
+      parentName: Troll@Run(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.50000006, y: -0.50000006, z: -0.49999994, w: 0.49999994}
+      scale: {x: 2.54, y: 2.54, z: 2.54}
+    - name: Character001LLegPlatform
+      parentName: Troll@Run(Clone)
+      position: {x: -0.24, y: 0.24515703, z: 0.6885875}
+      rotation: {x: 0.4457525, y: -0.63660073, z: -0.36096328, w: 0.5155092}
+      scale: {x: 2.54, y: 2.54, z: 2.54}
+    - name: Character001RLegPlatform
+      parentName: Troll@Run(Clone)
+      position: {x: 0.24, y: 0.724, z: -0.769}
+      rotation: {x: -0.6197597, y: -0.10928033, z: 0.7653393, w: 0.13494986}
+      scale: {x: 2.54, y: 2.54, z: 2.54}
+    - name: Point001
+      parentName: Troll@Run(Clone)
+      position: {x: 0.63872516, y: 0.803726, z: 0.4272461}
+      rotation: {x: 0.39924836, y: 0.28607982, z: 0.5722665, w: 0.6567117}
+      scale: {x: 2.7857454, y: 2.7857456, z: 2.7857447}
+    - name: Bone_weapon
+      parentName: Point001
+      position: {x: -0.000000038146972, y: 0.000000038146972, z: -0.000000038146972}
+      rotation: {x: -0.49999994, y: 0.50000024, z: 0.49999982, w: -0.49999997}
+      scale: {x: 1.125775, y: 1.125775, z: 1.125775}
+    - name: Weapon_mesh
+      parentName: Bone_weapon
+      position: {x: -0.17765541, y: -0.000000114440915, z: 0.000000076293944}
+      rotation: {x: 0.50000024, y: 0.49999985, z: -0.5, w: -0.4999999}
+      scale: {x: 0.9914059, y: 0.9914059, z: 0.9914059}
+    - name: Character001Hub001
+      parentName: Troll@Run(Clone)
+      position: {x: 4.6063234e-14, y: 1.0313443, z: 0.046173934}
+      rotation: {x: -0.5, y: 0.50000006, z: 0.49999994, w: -0.5}
+      scale: {x: 2.5400002, y: 2.540001, z: 2.54}
+    - name: Character001Hub001Bone006
+      parentName: Character001Hub001
+      position: {x: -0.06773422, y: -0.0025666808, z: 0.13055563}
+      rotation: {x: -0.043881666, y: 0.8478998, z: 0.15864263, w: 0.50395733}
+      scale: {x: 0.9999999, y: 1.0000001, z: 1.0000002}
+    - name: Armor_belt(L)_mesh
+      parentName: Character001Hub001Bone006
+      position: {x: -0.09292825, y: 0.0048034145, z: -0.0013142013}
+      rotation: {x: 0.8433914, y: -0.00000018961983, z: 0.53729963, w: 0.00000019203732}
+      scale: {x: 1.1161004, y: 1.1161001, z: 1.1161002}
+    - name: Character001Hub001Bone007
+      parentName: Character001Hub001
+      position: {x: -0.058144875, y: 0.000000019073486, z: -0.12541808}
+      rotation: {x: -0.034601074, y: 0.953136, z: 0.0045555807, w: -0.30052257}
+      scale: {x: 0.9999999, y: 0.99999994, z: 1}
+    - name: Armor_belt(R)_mesh
+      parentName: Character001Hub001Bone007
+      position: {x: -0.092928216, y: 0.004803433, z: 0.001314125}
+      rotation: {x: 0.5372996, y: -0.000000049391787, z: 0.8433915, w: 0.00000006510532}
+      scale: {x: 1.1161, y: 1.1161, z: 1.1161}
+    - name: Character001Hub001Bone008
+      parentName: Character001Hub001
+      position: {x: -0.07751411, y: 0.15453525, z: 0.0000000011920929}
+      rotation: {x: 0.08476999, y: -0.09925291, z: -0.5897341, w: 0.7969797}
+      scale: {x: 1.0000001, y: 1.0000001, z: 0.9999999}
+    - name: Skull_mesh
+      parentName: Character001Hub001Bone008
+      position: {x: -0.026967516, y: -0.020079574, z: -0.000000076293944}
+      rotation: {x: 0.4999999, y: 0.5000001, z: -0.4999999, w: 0.5000001}
+      scale: {x: 1.1161, y: 1.1161, z: 1.1161}
+    - name: Character001Hub001Bone009
+      parentName: Character001Hub001
+      position: {x: -0.096459575, y: 0.12390481, z: 0.10631627}
+      rotation: {x: -0.61556846, y: 0.7601633, z: 0.09760866, w: 0.1835752}
+      scale: {x: 0.9999998, y: 0.9999999, z: 1.0000001}
+    - name: Horn(L)_mesh
+      parentName: Character001Hub001Bone009
+      position: {x: -0.08282741, y: 0.0038006876, z: -0.0059303665}
+      rotation: {x: 0.7071068, y: -0.000000054283753, z: 0.7071068, w: 0.000000054283753}
+      scale: {x: 1.1161, y: 1.1161, z: 1.1161}
+    - name: Character001Hub001Bone010
+      parentName: Character001Hub001
+      position: {x: -0.0964595, y: 0.12390482, z: -0.10631629}
+      rotation: {x: 0.017452406, y: 0.9998477, z: 0.0000000023239284, w: -0.00000013313777}
+      scale: {x: 0.9999999, y: 1.0000001, z: 1.0000001}
+    - name: Horn(R)_mesh
+      parentName: Character001Hub001Bone010
+      position: {x: -0.082827434, y: 0.0038006972, z: 0.005930519}
+      rotation: {x: 0.7071068, y: -0.0000001386596, z: 0.7071068, w: 0.0000001386596}
+      scale: {x: 1.1161, y: 1.1161, z: 1.1161}
+    - name: Character001Hub001Bone002
+      parentName: Character001Hub001
+      position: {x: -0.055637244, y: -0.13001376, z: 0.0000000023841857}
+      rotation: {x: -0, y: -0.000000059604645, z: 1, w: -0.000000059604645}
+      scale: {x: 0.9999997, y: 0.99999964, z: 0.99999976}
+    - name: Character001Hub001Bone002Bone001
+      parentName: Character001Hub001Bone002
+      position: {x: -0.0870103, y: 0, z: 0.000000009536743}
+      rotation: {x: 0.00000008940696, y: -0.000000074505806, z: -0.00000011920929, w: 1}
+      scale: {x: 1.0000006, y: 1.0000005, z: 1.0000004}
+    - name: Character001Hub001Bone002Bone001Bone001
+      parentName: Character001Hub001Bone002Bone001
+      position: {x: -0.04838586, y: 0.000000038146972, z: -0.000000019073486}
+      rotation: {x: -0, y: 0.00000010430813, z: 0.000000029802314, w: 1}
+      scale: {x: 0.9999998, y: 0.9999999, z: 0.9999999}
+    - name: Character001Hub001Bone004
+      parentName: Character001Hub001
+      position: {x: -0.04578552, y: 0.1353658, z: -0.04030938}
+      rotation: {x: -0, y: -1, z: -0, w: 0}
+      scale: {x: 0.9999999, y: 1, z: 1.0000004}
+    - name: Character001Hub001Bone003Bone001
+      parentName: Character001Hub001Bone004
+      position: {x: -0.103003636, y: 0.000000009536743, z: 0.000000009536743}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 0.99999976}
+    - name: Character001Hub001Bone003Bone001Bone001
+      parentName: Character001Hub001Bone003Bone001
+      position: {x: -0.10720721, y: 0, z: 0}
+      rotation: {x: 0.000000059604645, y: 0.000000059604645, z: -0, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.9999999}
+    - name: Character001Hub001Bone001
+      parentName: Character001Hub001
+      position: {x: -0.04714069, y: 0.15778755, z: 0.0000000035762786}
+      rotation: {x: -0, y: -0, z: 1, w: 0}
+      scale: {x: 0.9999997, y: 1.0000004, z: 1}
+    - name: Character001Hub001Bone001Bone001
+      parentName: Character001Hub001Bone001
+      position: {x: -0.060941428, y: 0, z: 0}
+      rotation: {x: 0.000000029802322, y: 0.000000029802322, z: -0.000000029802322, w: 1}
+      scale: {x: 0.9999998, y: 0.99999976, z: 0.9999998}
+    - name: Character001Spine1
+      parentName: Character001Hub001
+      position: {x: -0.09328006, y: -0.05199785, z: 0.00000000834465}
+      rotation: {x: -0.000000029802322, y: 0.000000029802322, z: -0.000000029802322, w: -1}
+      scale: {x: 1.0000001, y: 0.99999964, z: 1.0000001}
+    - name: Character001Spine2
+      parentName: Character001Spine1
+      position: {x: -0.04266163, y: -0.000000019073486, z: -0.0000000011920929}
+      rotation: {x: 0.000000029802322, y: -0.000000029802322, z: 0.000000029802322, w: -1}
+      scale: {x: 0.9999997, y: 1.0000001, z: 1.0000002}
+    - name: Character001Hub002
+      parentName: Character001Spine2
+      position: {x: -0.050753783, y: -0.000000019073486, z: 0}
+      rotation: {x: 0.00000008940698, y: -0.000000029802326, z: 0.05390031, w: 0.99854636}
+      scale: {x: 1.0000004, y: 1.0000004, z: 1.0000004}
+    - name: Character001Hub002Bone001
+      parentName: Character001Hub002
+      position: {x: -0.15696044, y: 0.107891254, z: -0.000000047683713}
+      rotation: {x: 0.000000101909094, y: 0.00000010574024, z: 0.50820863, w: -0.861234}
+      scale: {x: 1.0000001, y: 0.9999998, z: 0.99999976}
+    - name: Rings_mesh
+      parentName: Character001Hub002Bone001
+      position: {x: 0.42959976, y: 0.6246554, z: -0.00000012397766}
+      rotation: {x: 0.6089843, y: 0.35935795, z: -0.6089843, w: 0.35935795}
+      scale: {x: 1.1161, y: 1.1161, z: 1.1161}
+    - name: Body_Eyes
+      parentName: Character001Hub002Bone001
+      position: {x: -0.081234284, y: 0.005751419, z: 0}
+      rotation: {x: 0.6089843, y: 0.35935795, z: -0.6089843, w: 0.35935795}
+      scale: {x: 1.1161, y: 1.1161, z: 1.1161}
+    - name: Jaw_up_Mesh
+      parentName: Character001Hub002Bone001
+      position: {x: -0.07862388, y: 0.043164175, z: -0.000089035035}
+      rotation: {x: 0.6089843, y: 0.35935795, z: -0.6089843, w: 0.35935795}
+      scale: {x: 1.1161, y: 1.1161, z: 1.1161}
+    - name: Character001Hub002Bone001Bone002
+      parentName: Character001Hub002Bone001
+      position: {x: -0.087249145, y: 0.003656311, z: 0.025632946}
+      rotation: {x: 0.1307806, y: 0.4923031, z: -0.20867656, w: 0.8348582}
+      scale: {x: 1.0000004, y: 1.0000002, z: 1.0000001}
+    - name: Character001Hub002Bone001Bone003
+      parentName: Character001Hub002Bone001
+      position: {x: -0.08724907, y: 0.0036563491, z: -0.025632955}
+      rotation: {x: 0.13078064, y: 0.49230292, z: 0.20867658, w: -0.83485836}
+      scale: {x: 1.0000007, y: 1.0000007, z: 0.9999995}
+    - name: Character001Hub002Bone001Bone001
+      parentName: Character001Hub002Bone001
+      position: {x: -0.03788643, y: -0.0022307967, z: -0.000000007152557}
+      rotation: {x: 0.000000005066614, y: 0.000000059038964, z: 0.5888136, w: -0.80826885}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000002}
+    - name: Jaw_down_Mesh
+      parentName: Character001Hub002Bone001Bone001
+      position: {x: -0.06215351, y: -0.019080658, z: 0.000029978752}
+      rotation: {x: 0.2806282, y: 0.6490361, z: -0.2806282, w: 0.6490361}
+      scale: {x: 1.1161, y: 1.1161001, z: 1.1161001}
+    - name: Character001RArmCollarbone
+      parentName: Character001Hub002
+      position: {x: -0.13004127, y: -0.026733778, z: -0.03755251}
+      rotation: {x: 0.00000013807326, y: -0.75751185, z: 0.00000012515254, w: 0.6528215}
+      scale: {x: 0.99999976, y: 1.0000001, z: 0.99999994}
+    - name: Character001RArm1
+      parentName: Character001RArmCollarbone
+      position: {x: -0.1152754, y: 0, z: -0.000000076293944}
+      rotation: {x: 0.0033167393, y: 0.046007957, z: -0.001122924, w: 0.998935}
+      scale: {x: 0.9999995, y: 0.99999964, z: 1.0000004}
+    - name: Character001RArm2
+      parentName: Character001RArm1
+      position: {x: -0.17707062, y: 0, z: 0.000000038146972}
+      rotation: {x: -0.00000010454096, y: -0.00000010430813, z: -0.016178548, w: 0.99986917}
+      scale: {x: 1.0000013, y: 1.000001, z: 1.0000001}
+    - name: Armor_hand(R)_Mesh
+      parentName: Character001RArm2
+      position: {x: -0.15991871, y: -0.0065522194, z: 0.059903983}
+      rotation: {x: 0.29958656, y: 0.008083698, z: 0.95371336, w: -0.024768444}
+      scale: {x: 1.1160996, y: 1.1161, z: 1.1161}
+    - name: Character001RArmPalm
+      parentName: Character001RArm2
+      position: {x: -0.21310033, y: 0.000000019073486, z: 0.000000038146972}
+      rotation: {x: 0.6992567, y: -0.022872489, z: 0.026418816, w: 0.7140161}
+      scale: {x: 1.0000006, y: 0.9999997, z: 1.0000006}
+    - name: Character001RArmDigit11
+      parentName: Character001RArmPalm
+      position: {x: -0.037176225, y: -0.004275474, z: -0.03817513}
+      rotation: {x: -0.30250144, y: -0.20114371, z: 0.00835487, w: 0.931646}
+      scale: {x: 1.0000006, y: 1.0000002, z: 1.0000008}
+    - name: Character001RArmDigit12
+      parentName: Character001RArmDigit11
+      position: {x: -0.045124207, y: 0, z: 0.000000019073486}
+      rotation: {x: -0.000000044703484, y: 0.000000059604645, z: 0.032041848, w: 0.99948657}
+      scale: {x: 1.0000008, y: 0.99999964, z: 0.9999998}
+    - name: Character001RArmDigit13
+      parentName: Character001RArmDigit12
+      position: {x: -0.017758178, y: 0.000000009536743, z: 0}
+      rotation: {x: -0.00000013276724, y: 0.00000003430938, z: -0.005245814, w: 0.99998623}
+      scale: {x: 1.0000006, y: 0.9999981, z: 0.9999992}
+    - name: Character001RArmDigit21
+      parentName: Character001RArmPalm
+      position: {x: -0.117843546, y: -0.009235344, z: -0.030283788}
+      rotation: {x: -0.00022318953, y: -0.049501408, z: 0.0067161084, w: 0.99875146}
+      scale: {x: 1.0000004, y: 1.0000002, z: 1.0000012}
+    - name: Character001RArmDigit22
+      parentName: Character001RArmDigit21
+      position: {x: -0.035823174, y: -0.000000009536743, z: 0.000000023841856}
+      rotation: {x: 0.000000077971045, y: 0.0000000037252899, z: -0.0000003455079, w: 1}
+      scale: {x: 1.0000005, y: 0.9999993, z: 1.0000006}
+    - name: Character001RArmDigit23
+      parentName: Character001RArmDigit22
+      position: {x: -0.02411026, y: 0, z: 0.000000014305114}
+      rotation: {x: 0.00000036675277, y: -0.00000009685752, z: -0.0000015254944, w: 1}
+      scale: {x: 1.0000032, y: 0.99999565, z: 1.0000002}
+    - name: Character001RArmDigit31
+      parentName: Character001RArmPalm
+      position: {x: -0.11354608, y: -0.0032471083, z: 0.009710798}
+      rotation: {x: 0.0005955099, y: -0.04852749, z: 0.019487564, w: 0.99863154}
+      scale: {x: 1.0000005, y: 1.0000007, z: 1.0000018}
+    - name: Character001RArmDigit32
+      parentName: Character001RArmDigit31
+      position: {x: -0.037840653, y: 0, z: 0.0000000047683715}
+      rotation: {x: 0.00000003502135, y: 0.000000011175868, z: -0.00000017037331, w: 1}
+      scale: {x: 1.0000001, y: 0.99999976, z: 1.0000001}
+    - name: Character001RArmDigit33
+      parentName: Character001RArmDigit32
+      position: {x: -0.024974098, y: -0.000000009536743, z: -0.0000000047683715}
+      rotation: {x: 0.00000006206299, y: 0.0000000018626864, z: 0.0000008963827, w: 1}
+      scale: {x: 1.0000018, y: 0.9999982, z: 1.0000001}
+    - name: Character001RArmDigit41
+      parentName: Character001RArmPalm
+      position: {x: -0.10879156, y: -0.009235229, z: 0.04793534}
+      rotation: {x: 0.0036402042, y: -0.0520455, z: 0.027833404, w: 0.9982502}
+      scale: {x: 1.0000002, y: 0.9999998, z: 1.000001}
+    - name: Character001RArmDigit42
+      parentName: Character001RArmDigit41
+      position: {x: -0.02703373, y: 0.000000019073486, z: 0.000000019073486}
+      rotation: {x: -0, y: -0.000000022351742, z: 0.00000011920929, w: 1}
+      scale: {x: 0.99999976, y: 0.9999996, z: 1.0000004}
+    - name: Character001RArmDigit43
+      parentName: Character001RArmDigit42
+      position: {x: -0.022035446, y: -0.000000019073486, z: -0.000000014305114}
+      rotation: {x: 0.000000032449407, y: -0.000000022351735, z: -0.00000013750721, w: 1}
+      scale: {x: 1.0000002, y: 0.9999998, z: 0.9999998}
+    - name: Character001LArmCollarbone
+      parentName: Character001Hub002
+      position: {x: -0.13004127, y: -0.026733778, z: 0.03755248}
+      rotation: {x: 0.000000093790206, y: -0.757512, z: -0.000000040214147, w: -0.6528213}
+      scale: {x: 0.9999998, y: 1.0000001, z: 1.0000002}
+    - name: Character001LArm1
+      parentName: Character001LArmCollarbone
+      position: {x: -0.11527542, y: 0.000000019073486, z: 0}
+      rotation: {x: -0.0033166383, y: -0.04600814, z: -0.0011229878, w: 0.998935}
+      scale: {x: 0.9999992, y: 0.9999998, z: 1.0000002}
+    - name: Character001LArm2
+      parentName: Character001LArm1
+      position: {x: -0.17707062, y: -0.000000038146972, z: -0.000000038146972}
+      rotation: {x: 0.00000004307367, y: 0.000000029802322, z: -0.016178556, w: 0.99986917}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1}
+    - name: Armor_hand(L)_Mesh
+      parentName: Character001LArm2
+      position: {x: -0.15991876, y: -0.0065522385, z: -0.059903678}
+      rotation: {x: 0.95371336, y: 0.024768608, z: 0.29958642, w: -0.008083761}
+      scale: {x: 1.1161001, y: 1.1160997, z: 1.1160998}
+    - name: Character001LArmPalm
+      parentName: Character001LArm2
+      position: {x: -0.21310039, y: 0.000000019073486, z: -0.000000038146972}
+      rotation: {x: -0.69925666, y: 0.022872213, z: 0.02641864, w: 0.7140162}
+      scale: {x: 1.0000006, y: 1.0000001, z: 1.0000004}
+    - name: Character001LArmDigit11
+      parentName: Character001LArmPalm
+      position: {x: -0.03717617, y: -0.004275627, z: 0.038175162}
+      rotation: {x: 0.30250177, y: 0.20114215, z: 0.008353856, w: 0.9316462}
+      scale: {x: 0.9999996, y: 0.9999991, z: 1.0000005}
+    - name: Character001LArmDigit12
+      parentName: Character001LArmDigit11
+      position: {x: -0.045124166, y: -0.0000000047683715, z: 0}
+      rotation: {x: -0.0000001937151, y: -0.00000011920929, z: 0.032041356, w: 0.9994866}
+      scale: {x: 1.0000001, y: 1.0000001, z: 0.9999998}
+    - name: Character001LArmDigit13
+      parentName: Character001LArmDigit12
+      position: {x: -0.01775814, y: -0.000000014305114, z: 0.000000009536743}
+      rotation: {x: -0.00000022304296, y: 0.000000037983117, z: -0.0052465186, w: 0.99998623}
+      scale: {x: 1.0000013, y: 0.99999994, z: 1.0000004}
+    - name: Character001LArmDigit21
+      parentName: Character001LArmPalm
+      position: {x: -0.11784359, y: -0.009235382, z: 0.030283775}
+      rotation: {x: 0.00022327894, y: 0.049500663, z: 0.0067157806, w: 0.99875146}
+      scale: {x: 1.0000005, y: 0.99999934, z: 1}
+    - name: Character001LArmDigit22
+      parentName: Character001LArmDigit21
+      position: {x: -0.035823174, y: 0, z: 0}
+      rotation: {x: 0.00000016534837, y: -0.000000014901159, z: 0.00000040805003, w: 1}
+      scale: {x: 1.0000008, y: 1.0000005, z: 1.0000007}
+    - name: Character001LArmDigit23
+      parentName: Character001LArmDigit22
+      position: {x: -0.024110269, y: -0.000000038146972, z: 0}
+      rotation: {x: 0.00000034166996, y: -0.000000033527513, z: 0.0000013830214, w: 1}
+      scale: {x: 1.0000037, y: 0.9999965, z: 0.99999976}
+    - name: Character001LArmDigit31
+      parentName: Character001LArmPalm
+      position: {x: -0.113546066, y: -0.003247261, z: -0.009710769}
+      rotation: {x: -0.0005952715, y: 0.048526745, z: 0.019487806, w: 0.99863166}
+      scale: {x: 1, y: 0.99999946, z: 0.9999998}
+    - name: Character001LArmDigit32
+      parentName: Character001LArmDigit31
+      position: {x: -0.037840653, y: 0.000000019073486, z: 0}
+      rotation: {x: 0.0000000102383515, y: -0.000000052154057, z: 0.00000033511978, w: 1}
+      scale: {x: 0.9999997, y: 0.9999996, z: 0.9999996}
+    - name: Character001LArmDigit33
+      parentName: Character001LArmDigit32
+      position: {x: -0.024974087, y: -0.000000038146972, z: -0.000000038146972}
+      rotation: {x: -0.000000056408172, y: 0.00000003725291, z: -0.0000008704013, w: 1}
+      scale: {x: 1.0000014, y: 0.99999845, z: 1}
+    - name: Character001LArmDigit41
+      parentName: Character001LArmPalm
+      position: {x: -0.10879156, y: -0.009235306, z: -0.04793537}
+      rotation: {x: -0.0036408594, y: 0.05204464, z: 0.027832545, w: 0.9982502}
+      scale: {x: 0.99999976, y: 0.9999995, z: 1}
+    - name: Character001LArmDigit42
+      parentName: Character001LArmDigit41
+      position: {x: -0.027033767, y: -0.000000019073486, z: 0}
+      rotation: {x: -0.000000029802322, y: -0.000000007450581, z: -0.0000000023283064, w: 1}
+      scale: {x: 0.99999964, y: 0.9999996, z: 1.0000001}
+    - name: Character001LArmDigit43
+      parentName: Character001LArmDigit42
+      position: {x: -0.022035446, y: 0, z: 0}
+      rotation: {x: 0.00000008479696, y: 0.00000002235174, z: -0.00000003679935, w: 1}
+      scale: {x: 1.0000004, y: 1.0000001, z: 0.9999998}
+    - name: Character001Hub002Bone002
+      parentName: Character001Hub002
+      position: {x: -0.20940727, y: -0.008101463, z: 0.10314829}
+      rotation: {x: 0.000000059604645, y: -0.88533175, z: 0.000000044703484, w: -0.46496}
+      scale: {x: 0.9999993, y: 1.0000004, z: 1.0000006}
+    - name: Shoulder_strap(L)_mesh
+      parentName: Character001Hub002Bone002
+      position: {x: -0.0942218, y: -0.0022348594, z: -0.030069122}
+      rotation: {x: 0.95480037, y: -0.00000005010304, z: 0.2972478, w: 0.00000018339563}
+      scale: {x: 1.1161001, y: 1.1161, z: 1.1161001}
+    - name: Character001Hub002Bone003
+      parentName: Character001Hub002
+      position: {x: -0.23328018, y: -0.024293995, z: -0.1002957}
+      rotation: {x: 0.00000007773231, y: -0.88533175, z: 0.00000012347844, w: 0.46496007}
+      scale: {x: 1.0000007, y: 1.0000001, z: 1.0000007}
+    - name: Shoulder_strap(R)_mesh
+      parentName: Character001Hub002Bone003
+      position: {x: -0.094221815, y: -0.0022348403, z: 0.030069198}
+      rotation: {x: 0.29724777, y: -0.0000002867244, z: 0.95480037, w: 0.00000015743059}
+      scale: {x: 1.1161, y: 1.1161, z: 1.1161}
+    - name: Character001Hub001Bone005
+      parentName: Character001Hub001
+      position: {x: -0.045520857, y: 0.13522919, z: -0.000000005960464}
+      rotation: {x: 0.000000029802326, y: -1, z: -0.000000029802326, w: 0.000000029802326}
+      scale: {x: 0.9999993, y: 0.9999993, z: 0.99999946}
+    - name: Character001Hub001Bone005Bone001
+      parentName: Character001Hub001Bone005
+      position: {x: -0.10321522, y: -0.000000009536743, z: 0}
+      rotation: {x: 0.000000029802326, y: -0.000000029802326, z: 0.000000029802326, w: 1}
+      scale: {x: 1.0000018, y: 1.0000018, z: 1.0000012}
+    - name: Character001Hub001Bone005Bone001Bone001
+      parentName: Character001Hub001Bone005Bone001
+      position: {x: -0.107432455, y: 0.0000000047683715, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 0.99999994, y: 1.0000002, z: 0.99999976}
+    - name: Character001Hub001Bone003
+      parentName: Character001Hub001
+      position: {x: -0.0457856, y: 0.13536581, z: 0.040309384}
+      rotation: {x: 0.000000029802326, y: -1, z: -0.000000029802326, w: 0.000000029802326}
+      scale: {x: 0.9999993, y: 0.9999993, z: 0.99999946}
+    - name: Character001Hub001Bone003Bone002
+      parentName: Character001Hub001Bone003
+      position: {x: -0.10300361, y: 0.0000000047683715, z: 0.0000000047683715}
+      rotation: {x: 0.000000029802326, y: -0.000000029802326, z: 0.000000029802326, w: 1}
+      scale: {x: 1.0000018, y: 1.0000018, z: 1.0000012}
+    - name: Character001h
+      parentName: Character001Hub001Bone003Bone002
+      position: {x: -0.10720724, y: 0.0000000047683715, z: 0}
+      rotation: {x: -0.000000029802322, y: 0.000000029802322, z: -0.000000029802322, w: 1}
+      scale: {x: 0.9999997, y: 1.0000001, z: 0.9999997}
+    - name: Character001RLeg1
+      parentName: Character001Hub001
+      position: {x: -0.005690231, y: -0.023565598, z: -0.08078858}
+      rotation: {x: 0.051009864, y: -0.99582595, z: 0.004310459, w: 0.07556605}
+      scale: {x: 1.0000013, y: 1, z: 1.0000001}
+    - name: Character001RLeg2
+      parentName: Character001RLeg1
+      position: {x: -0.234565, y: 0.000000705719, z: 0.00000036239624}
+      rotation: {x: 0.016198665, y: -0.022854637, z: 0.20994581, w: 0.9773117}
+      scale: {x: 1.0000012, y: 1.0000008, z: 1.0000013}
+    - name: Armor_leg(R)_Mesh
+      parentName: Character001RLeg2
+      position: {x: -0.00025136946, y: 0.061418265, z: -0.003769188}
+      rotation: {x: 0.66167736, y: -0.08691667, z: 0.7321646, w: 0.13624808}
+      scale: {x: 1.1161, y: 1.1161011, z: 1.1160989}
+    - name: Character001RLegAnkle
+      parentName: Character001RLeg2
+      position: {x: -0.10244295, y: 0.000000009536743, z: 0}
+      rotation: {x: 0.019729903, y: -0.051036276, z: -0.54851973, w: 0.8343454}
+      scale: {x: 1.0000021, y: 1.0000007, z: 1.0000007}
+    - name: Character001RLegDigit11
+      parentName: Character001RLegAnkle
+      position: {x: -0.114733525, y: 0, z: 0}
+      rotation: {x: -0.011629396, y: -0.030324971, z: -0.35293216, w: 0.935085}
+      scale: {x: 1.0000025, y: 0.9999972, z: 1.0000006}
+    - name: Armors_toe(R)_mesh
+      parentName: Character001RLegDigit11
+      position: {x: -0.057654284, y: 0.028661435, z: -0.0022393225}
+      rotation: {x: -0.5, y: -0.50000006, z: -0.5, w: 0.50000006}
+      scale: {x: 1.1161001, y: 1.116099, z: 1.116101}
+    - name: Character001LLeg1
+      parentName: Character001Hub001
+      position: {x: -0.0056901933, y: -0.023565598, z: 0.08078859}
+      rotation: {x: 0.05100863, y: -0.9958259, z: -0.004309312, w: -0.07556668}
+      scale: {x: 0.9999994, y: 0.99999976, z: 1.0000006}
+    - name: Character001LLeg2
+      parentName: Character001LLeg1
+      position: {x: -0.23456499, y: 0.0000007629394, z: -0.0000003528595}
+      rotation: {x: -0.016194953, y: 0.022878032, z: 0.20978542, w: 0.97734565}
+      scale: {x: 1.0000018, y: 0.999999, z: 1.0000006}
+    - name: Armor_leg(L)_Mesh
+      parentName: Character001LLeg2
+      position: {x: -0.00025788785, y: 0.061421964, z: 0.0038178442}
+      rotation: {x: 0.7320672, y: -0.13624339, z: 0.6617951, w: 0.08684865}
+      scale: {x: 1.1161007, y: 1.1161001, z: 1.116099}
+    - name: Character001LLegAnkle
+      parentName: Character001LLeg2
+      position: {x: -0.10244292, y: 0.000000019073486, z: -0.0000000023841857}
+      rotation: {x: -0.019793544, y: 0.050908253, z: -0.5482069, w: 0.8345572}
+      scale: {x: 1.0000029, y: 0.9999977, z: 1.0000007}
+    - name: Character001LLegDigit11
+      parentName: Character001LLegAnkle
+      position: {x: -0.11473354, y: 0, z: -0.0000000023841857}
+      rotation: {x: 0.011592541, y: 0.030437343, z: -0.35313097, w: 0.93500686}
+      scale: {x: 1.0000042, y: 0.9999968, z: 1.0000007}
+    - name: Armors_toe(L)_mesh
+      parentName: Character001LLegDigit11
+      position: {x: -0.057650182, y: 0.028661689, z: 0.0022531128}
+      rotation: {x: -0.5, y: -0.50000006, z: -0.5, w: 0.50000006}
+      scale: {x: 1.1161008, y: 1.1160991, z: 1.1161001}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
